@@ -3,22 +3,20 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build":      "grunt && node lib/download-fotovorschlag-toots.cjs && node lib/download-blogroll-feeds.cjs && hexo generate && npx pagefind",
-    "generate":   "grunt && node lib/download-fotovorschlag-toots.cjs && node lib/download-blogroll-feeds.cjs && hexo generate",
+    "downloads":  "node lib/download-blogroll-feeds.cjs && node lib/download-fotovorschlag-toots.cjs",
+    "assets":     "node lib/extract_asset_photo_metas.cjs",
+    "build":      "grunt && npm run downloads && hexo generate",
     "genwarning": "npx cross-env NODE_OPTIONS=--trace-deprecation hexo generate",
-    "start":      "grunt && node lib/download-blogroll-feeds.cjs && hexo generate && npx pagefind && hexo server",
-    "refresh":    "hexo clean && hexo generate",
-    "go":         "grunt && node lib/download-fotovorschlag-toots.cjs && node lib/extract_asset_photo_metas.cjs && node lib/download-blogroll-feeds.cjs && hexo generate && hexo server",
     "blog":       "hexo generate && hexo server",
-    "feeds":      "node lib/download-blogroll-feeds.cjs",
-    "all":        "grunt && node lib/download-fotovorschlag-toots.cjs && node lib/download-blogroll-feeds.cjs && hexo clean && hexo generate && npx pagefind && hexo server",
+    "go":         "grunt && npm run downloads && npm run assets && hexo generate && hexo server",
+    "start":      "grunt && npm run downloads && npm run assets && hexo generate && npx pagefind && hexo server",
+    "all":        "grunt && npm run downloads && npm run assets && hexo clean && hexo generate && npx pagefind && hexo server",
     "webmention": "hexo webmention --send",
     "pool":       "node lib/_run_photo-generator_pool.cjs",
     "reserve":    "node lib/_run_photo-generator_reserve.cjs",
     "shed":       "node lib/_run_photo-generator_shed.cjs",
     "temp":       "node lib/_run_photo-generator_temp.cjs",
-    "linkjournal":"node lib/_run_linkjournal-converter.cjs",
-    "assets":     "node lib/extract_asset_photo_metas.cjs"
+    "linkjournal":"node lib/_run_linkjournal-converter.cjs"
   },
   "hexo": {
     "version": "8.1.2"

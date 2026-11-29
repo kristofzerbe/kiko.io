@@ -30,8 +30,8 @@ jobs:
         run: |
           touch .env
           echo DEEPL_API_KEY=$DEEPL_API_KEY >> .env
-      - name: Run Grunt, Download Feeds & Hexo Generate
-        run: npm run generate
+      - name: Run Grunt, Downloads & Hexo Generate
+        run: npm run build
       - name: Run Pagefind
         run: npm_config_yes=true npx pagefind
       #---------------------------------------------------
