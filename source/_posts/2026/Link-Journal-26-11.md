@@ -18,9 +18,7 @@ related:
   - Link-Journal-26-08
 syndication:
   - site: Bubbles
-    url: 
-  - site: Mastodon
-    url: 
+    url: https://bubbles.town/entry/44832075
 ---
 
 Over the past month of November, I've collected 9 links for my link journal.
