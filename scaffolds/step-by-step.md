@@ -15,8 +15,6 @@ tags:
 related:
   - xxx
 syndication:
-  - site: GitHub
-    url: 
   - site: Bubbles
     url: 
   - site: Mastodon

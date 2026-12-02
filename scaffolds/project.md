@@ -19,8 +19,6 @@ bandcamp:
   album: xxx|0
   track: xxx|0
 syndication:
-  - site: GitHub
-    url: 
   - site: Bubbles
     url: 
   - site: Mastodon

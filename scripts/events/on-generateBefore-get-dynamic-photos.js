@@ -62,14 +62,11 @@ hexo.on('generateBefore', function() {
   if (!fs.existsSync(boxesFile)) { log.warn("Error loading " + red(boxesFile)); }
   let boxesJson = JSON.parse(fs.readFileSync(boxesFile));
 
-  let linksFV = [];
-  let fvFile = path.join(_rootDir, config.static_dir, "photo-syn-fotovorschlag.json");
-  if (!fs.existsSync(fvFile)) { log.warn("Error loading " + red(fvFile)); }
-  let fvJson = JSON.parse(fs.readFileSync(fvFile));
-
   let potdFile = path.join(_rootDir, config.static_dir, "photo-of-the-day.json");
   if (!fs.existsSync(potdFile)) { log.warn("Error loading " + red(potdFile)); }
   let potdJson = JSON.parse(fs.readFileSync(potdFile));
+
+  let linksFV = [];
 
   // Set Camera (Product) and Year for stats
   // & Collect Fotovorschlag Links
@@ -90,10 +87,6 @@ hexo.on('generateBefore', function() {
     if (potd) { p.meta.custom.potd = potd.date; }
 
   });
-
-  // process found Fotovorschlag links
-  const synCollectorFV = new SynCollector_Fotovorschlag(hexo, linksFV);
-  synCollectorFV.process();
 
 
   // PHOTOS page -------------------------------------------------------------------------
@@ -258,6 +251,9 @@ hexo.on('generateBefore', function() {
   pages.photosmore.items = [];
 
   // PHOTOS Fotovorschlag page ------------------------------------------------------------------
+  const synCollectorFV = new SynCollector_Fotovorschlag(hexo, linksFV);
+  let fvJson = synCollectorFV.process();
+  // -----
   let fvItems = [];
   fvJson.syndications.forEach((fvs) => {
     let fvPhoto = photosPublic.find(p => p.key === fvs.key);

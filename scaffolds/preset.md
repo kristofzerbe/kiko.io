@@ -16,8 +16,6 @@ tags:
 related:
   - 
 syndication:
-  - site: GitHub
-    url: 
   - site: Bubbles
     url: 
   - site: Mastodon
