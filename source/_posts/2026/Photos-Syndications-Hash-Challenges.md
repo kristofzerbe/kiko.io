@@ -25,9 +25,9 @@ bandcamp:
   track: Omniscient Messiah|2403672688
 syndication:
   - site: Bubbles
-    url: 
+    url: https://bubbles.town/entry/44832060
   - site: Mastodon
-    url: 
+    url: https://indieweb.social/@kiko/117716411679857343
 ---
 
 I think I'm a little bit obsessed with my photos these days and spend almost every free minute on them. For me, there are more aspects to this than you might think at first. Not only have I just finished editing the photos from my summer vacation in Poland, but years ago I started gradually turning this website into a platform to present my photos, and I'm constantly tinkering with new features. The latest addition is [Fotovorschlag](/photos/fotovorschlag), and with this post, I'd like to take a moment to recap how everything has developed with the photos on kiko.io.
