@@ -21,7 +21,7 @@ related:
   - SVWW-vs-Grosaspach-2026-10-24
 syndication:
   - site: Bubbles
-    url: 
+    url: https://bubbles.town/entry/44832902
 ---
 
 {% match_grid "SV-Wehen-Wiesbaden" "1:1" "SV-Meppen" %}
