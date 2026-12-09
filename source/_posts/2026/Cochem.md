@@ -23,9 +23,9 @@ bandcamp:
   track: Northern Lights|1807090521
 syndication:
   - site: Bubbles
-    url: 
+    url: https://bubbles.town/entry/44835940
   - site: Mastodon
-    url: 
+    url: https://indieweb.social/@kiko/117754936825000924
 ---
 
 On my sweetheart's birthday, we like to travel and leave our hectic everyday lives behind, at least for a few days. This year, the timing didn't quite work out, so we didn't pack our bags and head out until the first weekend in December.
