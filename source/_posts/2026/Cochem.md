@@ -26,6 +26,9 @@ syndication:
     url: https://bubbles.town/entry/44835940
   - site: Mastodon
     url: https://indieweb.social/@kiko/117754936825000924
+  - site: Pixelfed
+    title: Views
+    url: https://pixelfed.social/p/kristofz/1036173146690846726
 ---
 
 On my sweetheart's birthday, we like to travel and leave our hectic everyday lives behind, at least for a few days. This year, the timing didn't quite work out, so we didn't pack our bags and head out until the first weekend in December.
