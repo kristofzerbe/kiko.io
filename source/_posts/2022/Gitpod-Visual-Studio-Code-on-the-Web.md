@@ -4,7 +4,7 @@ title: Gitpod - Visual Studio Code on the Web
 subtitle: The popular code editor is conquering the browser and remote work and the Kiel-based company Gitpod is at the forefront with their solution
 date: 2022-07-17 15:00:00
 photograph:
-  file: D50_7090.jpg
+  file: D50_7090_2202.jpg
   name: Manometer
   socialmedia: /static/images/social-media/Gitpod-Visual-Studio-Code-on-the-Web.jpg
 series: Golem

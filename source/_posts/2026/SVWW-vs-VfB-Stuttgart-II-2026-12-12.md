@@ -21,7 +21,7 @@ related:
   - SVWW-vs-Havelse-2026-11-07
 syndication:
   - site: Bubbles
-    url: null
+    url: https://bubbles.town/entry/44839889
 ---
 
 {% match_grid "SV-Wehen-Wiesbaden" "3:1" "VfB-Stuttgart" %}
