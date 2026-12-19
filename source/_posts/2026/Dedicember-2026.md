@@ -23,12 +23,12 @@ bandcamp:
   track: The Tree And The Serpent|2553529991
 syndication:
   - site: Bubbles
-    url: 
+    url: https://bubbles.town/entry/44841920
   - site: Mastodon
-    url: 
+    url: https://indieweb.social/@kiko/117813045237186252
 ---
 
-The latest blog prompt from Robert Birming, called '[Dedicember](https://robertbirming.com/dedicember/)', is all about featuring a blogger whose work you admire. The one wo immediatly came to my mind was **David Bushell** ([@db](https://social.lol/@db)) and his website [dbushell.com](https://dbushell.com).
+The latest blog prompt from Robert Birming, called [#Dedicember](https://robertbirming.com/dedicember/), is all about featuring a blogger whose work you admire. The one wo immediatly came to my mind was **David Bushell** ([@db@social.lol](https://social.lol/@db)) and his website [dbushell.com](https://dbushell.com).
 
 <!-- more -->
 
