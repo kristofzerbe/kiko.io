@@ -8,6 +8,7 @@ photograph:
   file: 24-12-Suedafrika-1915-D50.jpg
   name: Addo Heart
   socialmedia: /static/images/social-media/Junited-2026.jpg
+series: Blog Prompt
 categories:
   - Collection
 tags:

@@ -10,7 +10,7 @@ photograph:
   file: D50_7023_2602.jpg
   name: Modern Keys
   socialmedia: /static/images/social-media/AuguStory-The-story-of-my-blog.jpg
-series: A New Blog
+series: Blog Prompt
 categories:
   - Coding
 tags:

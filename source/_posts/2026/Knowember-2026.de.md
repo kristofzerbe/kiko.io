@@ -10,6 +10,7 @@ photograph:
   file: 26-05-Sizilien-162-D50.jpg
   name: Reverently Illumination
   socialmedia: /static/images/social-media/Knowember-2026.jpg
+series: Blog Prompt
 categories:
   - Misc
 tags:
