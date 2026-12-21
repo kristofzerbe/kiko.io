@@ -3,7 +3,7 @@ title: Uses
 date: 2024-07-10 17:37:24
 permalink: /uses
 photograph:
-  file: $D50_7237.jpg
+  file: $D50_7237_2204.jpg
   name: Troubadour Accessoires
 caption: "/Uses"
 teaser: "What I use in my daily digital life"
