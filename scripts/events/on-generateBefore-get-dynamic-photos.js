@@ -46,11 +46,12 @@ hexo.on('generateBefore', function() {
   let pReserve = getUnusedPhotos("reserve", config.reserve_dir);
   let pPostPages = getPostAndPagePhotos();
   let pDrafts = getDraftPagePhotos();
+  let pContentOnly = getContentOnlyPagePhotos();
   let pDynamic = getDynamicPagePhotos();
   let pAnything = getAnythingPagePhotos();
   let pNotes = getNotesPhotos();
 
-  let photos = [...pHero, ...pPool, ...pReserve, ...pPostPages, ...pDrafts, ...pDynamic, ...pAnything, ...pNotes] // ...pShed
+  let photos = [...pHero, ...pPool, ...pReserve, ...pPostPages, ...pDrafts, ...pContentOnly, ...pDynamic, ...pAnything, ...pNotes] // ...pShed
     .filter(p => (p.name)) //filter out all without photo name
     .sort((a, b) => a.key.localeCompare(b.key));
   
@@ -566,6 +567,59 @@ function getDraftPagePhotos() {
 
     log.info("-> " + magenta(drafts.length) + " used photos in drafts");
     return drafts;
+}
+
+/** ================================================================================= */
+
+function getContentOnlyPagePhotos() {
+  const config = hexo.config;
+
+  var contentOnlyDir = path.join(_rootDir, config.source_dir, "_content-only");
+  var metaDir = path.join(_rootDir, config.static_dir, config.photo_dir, "meta");
+
+  let contentOnly = fs.readdirSync(contentOnlyDir)
+    .reduce((used, file) => {
+
+      const mdSource = path.join(contentOnlyDir, file);
+      const md = fs.readFileSync(mdSource);
+      let fm = front.parse(md);
+
+      if (fm.photograph && !fm.photograph.keepOutOfView) {
+
+        let key = fm.photograph.file.replace(".jpg", "");
+
+        let metaFile = path.join(metaDir, key + ".json");
+        let metaCreationDate, meta;
+        if (fs.existsSync(metaFile)) {
+          metaCreationDate = fs.statSync(metaFile).birthtime;
+          meta = JSON.parse(fs.readFileSync(metaFile));
+        }
+
+        let entry = {
+          key: key,
+          status: "used",
+          type: "page",
+          file: fm.photograph.file,
+          name: meta?.ObjectName || fm.photograph.name || meta?.custom?.name,
+          article: {
+            date: fm.date,
+            title: fm.title,
+            subtitle: fm.subTitle,
+            url: fm.permalink
+          },
+          pathMobile: "/" + path.join(config.photo_dir, "mobile", fm.photograph.file).replace(/\134/g,"/"),
+          pathNormal: "/" + path.join(config.photo_dir, "normal", fm.photograph.file).replace(/\134/g,"/"),
+          date: metaCreationDate,
+          meta: meta
+        };
+
+        used.push(entry);
+      }
+      return used;
+    }, []);
+  
+  log.info("-> " + magenta(contentOnly.length) + " used photos in content only pages");
+  return contentOnly;
 }
 
 /** ================================================================================= */
