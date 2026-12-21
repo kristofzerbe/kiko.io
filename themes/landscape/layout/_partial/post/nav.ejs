@@ -3,7 +3,7 @@
   <% if (post.prev){ %>
     <a href="<%- url_for(post.prev.path) %>" id="article-nav-newer" 
        class="article-nav-link">
-      <strong><%= __('newer') %></strong>
+      <strong>Newer</strong>
       <span>
       <% if (post.prev.title){ %>
         <%= post.prev.title %>
@@ -16,7 +16,7 @@
   <% if (post.next){ %>
     <a href="<%- url_for(post.next.path) %>" id="article-nav-older" 
        class="article-nav-link">
-      <strong><%= __('older') %></strong>
+      <strong>Older</strong>
       <span><%= post.next.title %></span>
     </a>
   <% } %>

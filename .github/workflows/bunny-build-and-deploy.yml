@@ -1,11 +1,11 @@
 name: Build & Deploy kiko.io @ Bunny
 
 on:
-  #push:
-    #branches:
-      #- master
-  #schedule:
-    #- cron: '0 2 * * *' # Run every day
+  push:
+    branches:
+      - master
+  schedule:
+    - cron: '0 2 * * *' # Run every day
   workflow_dispatch: # Run workflow manually, through the Github Actions Workflow page directly
   
 jobs:
