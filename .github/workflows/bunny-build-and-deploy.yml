@@ -1,0 +1,55 @@
+name: Build & Deploy kiko.io
+
+on:
+  #push:
+    #branches:
+      #- master
+  #schedule:
+    #- cron: '0 2 * * *' # Run every day
+  workflow_dispatch: # Run workflow manually, through the Github Actions Workflow page directly
+  
+jobs:
+  #================================================
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Give the default GITHUB_TOKEN write permission to commit and push the changed files back to the repository.
+    steps:
+      #------------------------------------------------
+      - uses: actions/checkout@v7
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: 'npm'
+      - run: npm install -force
+      #------------------------------------------------
+      - name: Create .env with Github Secrets
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+        run: |
+          touch .env
+          echo DEEPL_API_KEY=$DEEPL_API_KEY >> .env
+      - name: Run Grunt, Downloads & Hexo Generate
+        run: npm run build
+      - name: Run Pagefind
+        run: npm_config_yes=true npx pagefind
+      #------------------------------------------------
+      - name: Commit Changes on Files
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: Apply Changes
+          file_pattern: 'source/*.md data/* static/*.json'
+      #------------------------------------------------
+      - name: Deploy to BunnyCDN
+        uses: ayeressian/bunnycdn-storage-deploy@v2.4.6
+        with:
+          source: "docs"
+          storageZoneName: "${{ secrets.BUNNY_STORAGE_NAME }}"
+          storagePassword: "${{ secrets.BUNNY_STORAGE_PASSWORD }}"
+          accessKey: "${{ secrets.BUNNY_API_KEY }}"
+          pullZoneId: "${{ secrets.BUNNY_ZONE_ID }}"
+          upload: "true"
+          remove: "true"
+          purgePullZone: "true"
+          purgePullZoneDelay: "5"
