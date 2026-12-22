@@ -5,7 +5,7 @@ subtitle: All tag plugins used for kiko.io available on Github
 date: 2021-12-12T14:07:36.000Z
 outdates: never
 photograph:
-  file: D50_4919.jpg
+  file: D50_4919_2109.jpg
   name: Ready To Fly
   socialmedia: /static/images/social-media/Hexo-Tag-Plugin-Collection.jpg
 project: Hexo Tag Plugins

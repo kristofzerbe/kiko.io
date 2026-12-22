@@ -7,7 +7,7 @@ title: Links mit Obsidian sammeln und verarbeiten
 subtitle: Tschüss Trello ... es war schön mit Dir
 date: 2025-07-06 12:09:24
 photograph:
-  file: D50_3210.jpg
+  file: D50_3210_2306.jpg
   name: Floral Magic LIII
   socialmedia: /static/images/social-media/Collecting-Links-with-Obsidian-for-Processing.jpg
 categories:

@@ -2,7 +2,7 @@
 title: Thomas Garden
 permalink: /series/thomas-garden
 photograph:
-  file: $D50_1811.jpg
+  file: $D50_1811_2107.jpg
   name: Thomas' Garden II
 ---
 

@@ -4,7 +4,7 @@ slug: Link-Journal-26-01
 title: "Link Journal 26-01"
 date: 2026-02-01 13:51:51
 photograph:
-  file: D50_7454.jpg
+  file: D50_7454_2205.jpg
   name: Garden Beauties XIII
   socialmedia: /static/images/social-media/Link-Journal-26-01.jpg
 series: Link Journal

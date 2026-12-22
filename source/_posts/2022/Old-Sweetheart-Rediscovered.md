@@ -4,7 +4,7 @@ title: Old Sweetheart Rediscovered
 subtitle: OutlookSignature lives on as Go application
 date: 2022-06-21 13:21:15
 photograph:
-  file: D50_1092.jpg
+  file: D50_1092_2105.jpg
   name: Nature Finds A Way
   socialmedia: /static/images/social-media/Old-Sweetheart-Rediscovered.jpg
 categories:

@@ -4,7 +4,7 @@ title: Tringula And The Beauty Of Mathematics
 subtitle: Triangula is a great tool for artfully breaking up images into polygons. Another tool also makes it possible to use them as website placeholders.
 date: 2021-12-07T14:45:00.000Z
 photograph:
-  file: D50_0075.jpg
+  file: D50_0075_2104.jpg
   name: Thomas Wild Tulips
   socialmedia: /static/images/social-media/Tringula-And-The-Beauty-Of-Mathematics.jpg
 series: Golem

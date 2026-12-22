@@ -6,7 +6,7 @@ title: Collecting Links with Obsidian for Processing
 subtitle: Bye Trello ... it was nice with you
 date: 2025-07-06 12:09:24
 photograph:
-  file: D50_3210.jpg
+  file: D50_3210_2306.jpg
   name: Floral Magic LIII
   socialmedia: /static/images/social-media/Collecting-Links-with-Obsidian-for-Processing.jpg
 categories:

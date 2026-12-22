@@ -4,7 +4,7 @@ title: "Extension of downupPopup: Back Button, Escape Key & More"
 subtitle: Contributing to Ali Dinçer's Bottom Sheet project
 date: 2023-07-04 13:07:38
 photograph:
-  file: D50_7484.jpg
+  file: D50_7484_2205.jpg
   name: Garden Beauties XV
   socialmedia: /static/images/social-media/Extension-of-downupPopup-Back-Button-Escape-Key-More.jpg
 categories:

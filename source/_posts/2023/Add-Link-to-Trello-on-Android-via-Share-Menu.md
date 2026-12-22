@@ -4,7 +4,7 @@ title: Add Link to Trello on Android via Share Menu
 subtitle:
 date: 2023-11-13 17:11:47
 photograph:
-  file: D50_1524.jpg
+  file: D50_1524_2304.jpg
   name: Floral Magic VIII
   socialmedia: /static/images/social-media/Add-Link-to-Trello-on-Android-via-Share-Menu.jpg
 categories:

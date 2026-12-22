@@ -4,7 +4,7 @@ title: Top 10 Pens of Jon Kantner
 subtitle:
 date: 2023-05-08 15:34:15
 photograph:
-  file: D50_1577.jpg
+  file: D50_1577_2305.jpg
   name: Floral Magic XIV
   socialmedia: /static/images/social-media/Top-10-Pens-of-Jon-Kantner.jpg
 categories:

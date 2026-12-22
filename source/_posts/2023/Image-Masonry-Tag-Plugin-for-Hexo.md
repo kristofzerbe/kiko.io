@@ -35,25 +35,25 @@ Like ([Tiny Slider](https://github.com/ganlanyuan/tiny-slider)), Macy.js is also
 ``` html
 <div id="macy-container">
   <div>
-    <img src="/photos/normal/D50_0053.jpg" alt="">
+    <img src="/photos/normal/D50_0053_2104.jpg" alt="">
   </div>
   <div>
-    <img src="/photos/normal/D50_0075.jpg" alt="">
+    <img src="/photos/normal/D50_0075_2104.jpg" alt="">
   </div>
   <div>
-    <img src="/photos/normal/D50_0086.jpg" alt="">
+    <img src="/photos/normal/D50_0086_2104.jpg" alt="">
   </div>
   <div>
     <img src="/photos/normal/D50_1092.jpg" alt="">
   </div>
   <div>
-    <img src="/photos/normal/D50_1147.jpg" alt="">
+    <img src="/photos/normal/D50_1147_2106.jpg" alt="">
   </div>
   <div>
-    <img src="/photos/normal/D50_1577.jpg" alt="">
+    <img src="/photos/normal/D50_1577_2305.jpg" alt="">
   </div>
   <div>
-    <img src="/photos/normal/D50_1860.jpg" alt="">
+    <img src="/photos/normal/D50_1860_2107.jpg" alt="">
   </div>
 </div>  
 ```
@@ -98,25 +98,25 @@ To make it easy for Hexo users, I created a tag plugin from the code above and a
 
 ```js
 {% image_masonry
-  "../../photos/normal/D50_0053.jpg|Thomas' Ruby Prince I"
-  "../../photos/normal/D50_1860.jpg|Thomas' Garden VI"
-  "../../photos/normal/D50_0086.jpg|Thomas' German Flag"
-  "../../photos/normal/D50_1147.jpg|Poppy Green"
-  "../../photos/normal/D50_0075.jpg|Thomas Wild Tulips"
-  "../../photos/normal/D50_7474.jpg|Garden Beauties XIV"
-  "../../photos/normal/D50_4451.jpg|Garden Beauties I"
-  "../../photos/normal/D50_1577.jpg|Floral Magic XIV"
+  "../../photos/normal/D50_0053_2104.jpg|Thomas' Ruby Prince I"
+  "../../photos/normal/D50_1860_2107.jpg|Thomas' Garden VI"
+  "../../photos/normal/D50_0086_2104.jpg|Thomas' German Flag"
+  "../../photos/normal/D50_1147_2106.jpg|Poppy Green"
+  "../../photos/normal/D50_0075_2104.jpg|Thomas Wild Tulips"
+  "../../photos/normal/D50_7474_2205.jpg|Garden Beauties XIV"
+  "../../photos/normal/D50_4451_2108.jpg|Garden Beauties I"
+  "../../photos/normal/D50_1577_2305.jpg|Floral Magic XIV"
 %}
 ```
 
 **Live Output:**
 {% image_masonry
-  "../../photos/normal/D50_0053.jpg|Thomas' Ruby Prince I"
-  "../../photos/normal/D50_1860.jpg|Thomas' Garden VI"
-  "../../photos/normal/D50_0086.jpg|Thomas' German Flag"
-  "../../photos/normal/D50_1147.jpg|Poppy Green"
-  "../../photos/normal/D50_0075.jpg|Thomas Wild Tulips"
-  "../../photos/normal/D50_7474.jpg|Garden Beauties XIV"
-  "../../photos/normal/D50_4451.jpg|Garden Beauties I"
-  "../../photos/normal/D50_1577.jpg|Floral Magic XIV"
+  "../../photos/normal/D50_0053_2104.jpg|Thomas' Ruby Prince I"
+  "../../photos/normal/D50_1860_2107.jpg|Thomas' Garden VI"
+  "../../photos/normal/D50_0086_2104.jpg|Thomas' German Flag"
+  "../../photos/normal/D50_1147_2106.jpg|Poppy Green"
+  "../../photos/normal/D50_0075_2104.jpg|Thomas Wild Tulips"
+  "../../photos/normal/D50_7474_2205.jpg|Garden Beauties XIV"
+  "../../photos/normal/D50_4451_2108.jpg|Garden Beauties I"
+  "../../photos/normal/D50_1577_2305.jpg|Floral Magic XIV"
 %}

@@ -4,7 +4,7 @@ title: Radio Garden
 subtitle: Free, registration-free and simply cool - Travel through the radio stations of the world with Radio Garden
 date: 2023-02-02
 photograph:
-  file: D50_1147.jpg
+  file: D50_1147_2106.jpg
   name: Poppy Green
   socialmedia: /static/images/social-media/Radio-Garden.jpg
 series: Golem

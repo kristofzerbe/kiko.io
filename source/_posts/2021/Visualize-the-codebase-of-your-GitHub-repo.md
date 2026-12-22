@@ -4,7 +4,7 @@ title: Visualize the codebase of your GitHub repo
 subtitle: Try GitHub Next's repo-vizualizer action for generating a diagram of your codebase
 date: 2021-08-21T07:55:00.000Z
 photograph:
-  file: D50_0086.jpg
+  file: D50_0086_2104.jpg
   name: Thomas' German Flag
   socialmedia: /static/images/social-media/Visualize-the-codebase-of-your-GitHub-repo.jpg
 categories:

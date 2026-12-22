@@ -8,7 +8,7 @@ subtitle:
 date: 2025-11-09 12:10:14
 outdates: never
 photograph:
-  file: D50_4445.jpg
+  file: D50_4445_2108.jpg
   name: Garden Beauties IV
   socialmedia: /static/images/social-media/Mentions-United-GitHub-GraphQL.jpg
 project: mentions-united

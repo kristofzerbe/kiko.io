@@ -4,7 +4,7 @@ title: 'Discoveries #19 - Visual Helpers'
 subtitle:
 date: 2022-07-09 12:30:17
 photograph:
-  file: D50_0053.jpg
+  file: D50_0053_2104.jpg
   name: Thomas' Ruby Prince I
   socialmedia: /static/images/social-media/Discoveries-19-Visual-Helpers.jpg
 series: Discoveries

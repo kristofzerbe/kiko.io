@@ -4,7 +4,7 @@ title: Hexo, WebFinger and better discoverability
 subtitle: Providing a static Webfinger file via your own domain
 date: 2023-12-02 14:19:03
 photograph:
-  file: D50_4565.jpg
+  file: D50_4565_2108.jpg
   name: Bubbles
   socialmedia: /static/images/social-media/Hexo-Webfinger-and-better-discoverability.jpg
 series: A New Blog

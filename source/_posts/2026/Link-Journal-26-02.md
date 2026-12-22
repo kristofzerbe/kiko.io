@@ -4,7 +4,7 @@ slug: Link-Journal-26-02
 title: "Link Journal 26-02"
 date: 2026-03-01 13:51:59
 photograph:
-  file: D50_1510.jpg
+  file: D50_1510_2304.jpg
   name: Floral Magic IV
   socialmedia: /static/images/social-media/Link-Journal-26-02.jpg
 series: Link Journal

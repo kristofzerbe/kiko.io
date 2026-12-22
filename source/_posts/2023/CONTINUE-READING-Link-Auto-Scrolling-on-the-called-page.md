@@ -4,7 +4,7 @@ title: CONTINUE READING Link & Auto Scrolling on the called page
 subtitle: Help your user to read on directly
 date: 2023-07-29 16:14:35
 photograph:
-  file: D50_5099.jpg
+  file: D50_5099_2109.jpg
   name: Ground Light
   socialmedia: /static/images/social-media/CONTINUE-READING-Link-Auto-Scrolling-on-the-called-page.jpg
 series: A New Blog
