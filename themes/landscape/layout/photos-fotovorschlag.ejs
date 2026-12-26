@@ -35,9 +35,9 @@
   <div class="cards grid expanded">
     <% for(var i=0; i < page.items.length; i++) { %>
       <% if(page.items[i].key) { %>
-        <%- partial('_partial/photo-item', { item: page.items[i] }) %>
+        <%- partial('_partial/photo-item', { item: page.items[i], preheadFotovorschlag: true }) %>
       <% } else { %>
-        <%- partial('_partial/no-photo-item', { item: page.items[i] }) %>
+        <%- partial('_partial/no-photo-item', { item: page.items[i], preheadFotovorschlag: true }) %>
       <% } %>
     <% } %>
   </div>

@@ -11,15 +11,15 @@
      data-title="<%- item.name %>"
      data-date-created="<%- item.meta?.DateTimeOriginal ?? item.meta?.DateCreated %>">
 
-  <% if (item.fotovorschlag) { %>
+  <% if (preheadFotovorschlag && item.meta?.custom?.fotovorschlag) { %>
     <div class="prehead">
       <a class="link-mastodon" 
-         href="<%- item.fotovorschlag.replyto.url %>" 
+         href="<%- item.meta?.custom?.fotovorschlag.replyto.url %>" 
          title="Link Fotovorschlag"></a>
-      <strong><%- item.fotovorschlag.created %></strong>
+      <strong><%- item.meta?.custom?.fotovorschlag.created %></strong>
       <p>
-        <%- item.fotovorschlag.topic %><br>
-        <small><%- item.fotovorschlag.topic_en %></small>
+        <%- item.meta?.custom?.fotovorschlag.topic %><br>
+        <small><%- item.meta?.custom?.fotovorschlag.topic_en %></small>
       </p>
     </div>
   <% } %>

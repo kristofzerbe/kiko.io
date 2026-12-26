@@ -65,11 +65,19 @@
         <span><a href="<%= page.boxlink %>"><%= page.meta.custom.box %></a></span>
       </li>
       <% } %>
-      <% if (page.meta?.custom?.potd) { %>
+      <% if (page.meta?.custom?.fotovorschlag) { %>
       <li>
-        <label>Foto of the Day</label>
+        <label>Fotovorschlag</label>
+        <a href="/photos/fotovorschlag" class="incognito">
+          <%= new Date(page.meta?.custom?.fotovorschlag.created).toLocaleString('en-GB', { weekday:"long", year:"numeric", month:"long", day:"numeric"}) %>
+        </a>
+      </li>
+      <% } %>
+      <% if (page.meta?.custom?.photoOfTheDay) { %>
+      <li>
+        <label>Photo of the Day</label>
         <a href="/photo" class="incognito">
-          <%= new Date(page.meta?.custom?.potd).toLocaleString('en-GB', { weekday:"long", year:"numeric", month:"long", day:"numeric"}) %>
+          <%= new Date(page.meta?.custom?.photoOfTheDay).toLocaleString('en-GB', { weekday:"long", year:"numeric", month:"long", day:"numeric"}) %>
         </a>
       </li>
       <% } %>

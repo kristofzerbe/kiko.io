@@ -85,7 +85,7 @@ hexo.on('generateBefore', function() {
     }
 
     const potd = potdJson.find(i => i.key === p.key);
-    if (potd) { p.meta.custom.potd = potd.date; }
+    if (potd) { p.meta.custom.photoOfTheDay = potd.date; }
 
   });
 
@@ -259,20 +259,18 @@ hexo.on('generateBefore', function() {
   fvJson.syndications.forEach((fvs) => {
     let fvPhoto = photosPublic.find(p => p.key === fvs.key);
     if (fvPhoto) {
-      const fvPhotoClone = JSON.parse(JSON.stringify(fvPhoto));
-      fvPhotoClone.fotovorschlag = fvs;
-      fvItems.push(fvPhotoClone);
-      // console.log(fvPhotoClone);
+      fvPhoto.meta.custom.fotovorschlag = fvs;
+      fvItems.push(fvPhoto);
     }
   });
-  let fvMissing = fvJson.missed.map(entry => ({ key: null, name: "- Missed -", fotovorschlag: entry }));
+  let fvMissing = fvJson.missed.map(entry => ({ key: null, name: "[Missed]", meta: { custom: { fotovorschlag: entry }} }));
   // -----
   let fv = { name: "photos-fotovorschlag" };
   let mdFV = path.join("_dynamic", fv.name + ".md");
   fv = getMD(hexo, mdFV, fv);
   fv.content = fv.content.replace("{% items.count %}", fvItems.length);
   // Merge fvJson.missing with empty photo object and sort
-  fv.items = [...fvItems, ...fvMissing].sort((x, y) => new Date(y.fotovorschlag.created) - new Date(x.fotovorschlag.created));
+  fv.items = [...fvItems, ...fvMissing].sort((x, y) => new Date(y.meta?.custom?.fotovorschlag.created) - new Date(x.meta?.custom?.fotovorschlag.created));
   fv.dates = fvJson.syndications.map(s => s.created);
   pages.photosfv = fv;
   pages.photosmore.items.push(fv);
@@ -281,7 +279,7 @@ hexo.on('generateBefore', function() {
   let photoDay = { name: "photo-day" };
   let mdPhotoDay = path.join("_dynamic", photoDay.name + ".md");
   photoDay = getMD(hexo, mdPhotoDay, photoDay);
- 
+  // -----
   const tday = new Date();
   const tdayF = tday.toISOString().split('T')[0];
   photoDay.updated = tdayF;
