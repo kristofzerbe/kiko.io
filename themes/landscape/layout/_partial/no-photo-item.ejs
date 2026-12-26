@@ -1,0 +1,24 @@
+<div class="card photo no-photo">
+
+  <% if (item.fotovorschlag) { %>
+    <div class="prehead">
+      <a class="link-mastodon" 
+         href="<%- item.fotovorschlag.url %>" 
+         title="Link Fotovorschlag"></a>
+      <strong><%- item.fotovorschlag.created %></strong>
+      <p>
+        <%- item.fotovorschlag.topic %><br>
+        <small><%- item.fotovorschlag.topic_en %></small>
+      </p>
+    </div>
+  <% } %>
+
+  <span class="card-img">
+    <img src="/images/no-photo.png" alt="No Photo" />
+  </span>
+
+  <h3 class="italic">
+    <%- item.name %>
+  </h3>
+
+</div>

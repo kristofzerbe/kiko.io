@@ -85,11 +85,20 @@ h1.page-title + .cardset .cardview {
   width: 100%;
   background-color: var(--color-background);
 }
+.cards .card.no-photo .card-img img {
+  filter: invert(1);
+  background: none;
+  margin-top: var(--space-medium);
+  opacity: var(--opacity-meta);
+}
 
 .cards .card h3 {
   font-size: var(--font-cardtitle-size);
   font-weight: var(--font-weight-bold);
   line-height: var(--line-height-normal);
+}
+.cards .card.no-photo h3 {
+  opacity: var(--opacity-meta); 
 }
 
 .cards .card h3 a {
