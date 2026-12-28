@@ -2,6 +2,8 @@
 <html lang="en">
   
 <%
+  let nowSeed = Date.now();
+
   let meta = {
     type: "page",
     area: null,
@@ -318,9 +320,9 @@
   <link rel="preload" as="image" type="image/jpeg" href="<%= meta.imageUrl %>" imagesrcset="<%= meta.imageUrl.replace("normal", "mobile") %> 480w" id="img-preload">
   <link rel="preload" as="image" type="image/jpeg" href="<%= meta.photoUrl %>" imagesrcset="<%= meta.photoUrl.replace("normal", "mobile") %> 480w" id="photo-preload">  
 <% } %>
-    
-  <%- css('css/dist/asset-bundle.min.css') %>
-  <%- css('css/main.min.css') %>
+  
+  <link rel="stylesheet" href="/css/dist/asset-bundle.min.css?<%= nowSeed %>">
+  <link rel="stylesheet" href="/css/main.min.css?<%= nowSeed %>">
 
 <% if (page.photograph) { %>
   <style>
