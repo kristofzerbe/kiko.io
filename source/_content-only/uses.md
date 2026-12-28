@@ -9,7 +9,7 @@ caption: "/Uses"
 teaser: "What I use in my daily digital life"
 ---
 
-What stuff do I spend my digital life with? Here's my completely personal and non-transferable list of things I have today and desperately need and may have needed in the past. Inspired by Wes Bos' [uses.tech](https://uses.tech/) and updated annually, including through my [/DEFAULTS](/defaults) series and last updated on *19 December 2025*.
+What stuff do I spend my digital life with? Here's my completely personal and non-transferable list of things I have today and desperately need and may have needed in the past. Inspired by Wes Bos' [uses.tech](https://uses.tech/) and updated annually, including through my [/DEFAULTS](/defaults) series and last updated on *28 December 2026*.
 
 <hr class="divider" />
 
@@ -23,7 +23,7 @@ Of course, I no more have a classic desktop PC. Nowadays, the term refers more t
 
 ### Home Server
 
-I have a **[MINISFORUM GK41 Mini PC](https://store.minisforum.com/products/minisforum-gk41-mini-pc)** at home as a control centre for streaming, backups and various other automation tasks. Big WD hard drives are connected to the 4 USB 3.0 ports and mirror each other.
+I have a **[MINISFORUM GK41 Mini PC](https://store.minisforum.com/products/minisforum-gk41-mini-pc)** at home as a control centre for streaming, backups and various other automation tasks. Big WD hard drives are connected to the 4 USB 3.0 ports and mirror each other. But there will be a new device in the near future, because the performance of media services like Jellyfin is not good enough anymore.
 
 ### Tablet
 
@@ -35,7 +35,7 @@ My first mobile phone was a **Nokia**, of course, and with the transition to sma
 
 ### Photo
 
-My first piece of own technology was a camera build in the former GDR called **Praktika TL-5000**. Roll film, click, snap. When my expectations rose a little, I became a convinced Nikonian with a **Nikon F-301** and still am today. I have not yet been able to part with the 35mm format, now APS-C, either. This is probably also due to my impressive collection of lenses for this sensor format. At the moment I mainly use a **[Nikon D-500](https://imaging.nikon.com/imaging/lineup/dslr/d500/)** with the perfect everyday lens **[Tamron 18-400mm F/3.5-6.3 Di II VC HLD](https://www.tamron.com/global/consumer/lenses/b028/)**. For the more distant subjects, I have the **[Tamron SP 150-600mm F/5-6.3 Di VC USD G2](https://www.tamron.com/global/consumer/lenses/a022/)** ... my stovepipe. And a lot of boxes of accessories...
+My first piece of own technology was a camera build in the former GDR called **Praktika TL-5000**. Roll film, click, snap. When my expectations rose a little, I became a convinced Nikonian with a **Nikon F-301** and still am today. I have not yet been able to part with the 35mm format, now APS-C, either. This is probably also due to my impressive collection of lenses for this sensor format. So far I mainly used a **Nikon D-500** with the everyday lens **[Tamron 18-400mm F/3.5-6.3 Di II VC HLD](https://www.tamron.com/global/consumer/lenses/b028/)**. For the more distant subjects, I have my stovepipe, the **[Tamron SP 150-600mm F/5-6.3 Di VC USD G2](https://www.tamron.com/global/consumer/lenses/a022/)**. But I've already got its successor here: a brand-new **[Nikon Z 8](https://imaging.nikon.com/imaging/lineup/mirrorless/z_8/)** with a **[Nikkor Z 28-400mm f/4-8 VR](https://imaging.nikon.com/imaging/lineup/lens/z-mount/z_28-400mmf4-8_vr/)** , and I'm keen to see what it's like to switch to full-frame.
 
 </section>
 
@@ -45,7 +45,7 @@ My first piece of own technology was a camera build in the former GDR called **P
 
 ### Mail
 
-I don't remember when I wrote my first mail, but for a long time I was a **web.de** customer because I was fed up with fiddling with mail clients and since the release of **[Gmail](https://gmail.com)** in 2004 this has been my central communication service of personal use and since 2024 completely [Johnny-Decimal-structured](/post/Johnny-Decimal-Emerging-from-the-Abyss/). Since 2025, I have been establishing a second European base with **[Proton Mail](https://proton.me/mail)**.
+I don't remember when I wrote my first mail, but for a long time I was a **web.de** customer because I was fed up with fiddling with mail clients and since the release of **[Gmail](https://gmail.com)** in 2004 this has been my central communication service of personal use and since 2024 completely [Johnny-Decimal-structured](/post/Johnny-Decimal-Emerging-from-the-Abyss/). Since 2025, I have been establishing a second European base with **[Proton Mail](https://proton.me/mail)** and use it with my personal domain 95% of the time.
 
 ### Cloud Storage
 
@@ -57,13 +57,13 @@ Taking photos and not showing them to anyone is a waste of time. I publish my pu
 
 ### News
 
-On an Android smartphone from Google, their algorithm-based **Google News** is just a swipe away. A little closer to my real interests are the topics I subscribe to in **[Flipboard](https://flipboard.com/)**. For everything else, I have **[Feedly](https://feedly.com/)**, where I mainly read private blogs of a technical nature.
+On an Android smartphone from Google, their algorithm-based **Google News** is just a swipe away. A little closer to my real interests are the topics I subscribe to in **[Flipboard](https://flipboard.com/)**. For everything else, I have **[Feedly](https://feedly.com/)**, where I mainly read private blogs of a technical nature. For German news I currently use the brand-new web app **[Offenlage](https://www.offenlage.de)**, which is in beta right now.
 
 With the completion of the **[blogroll on kiko.io](/blogroll)** in 2024, which not only lists my favorite blogs, but also reads and displays the last available post from the configured feed, it has become a habit for me to read the latest posts from these bloggers first thing in the morning. My own blogroll reader, so to speak.
 
 ### Social media
 
-Apart from Instagram, I've completely left the Walled Gardens and moved into the Fediverse. For Mastodon I use their native Web UI or **[Elk](https://elk.zone)**.
+Apart from Instagram, I've completely left the Walled Gardens and moved into the Fediverse. For Mastodon I use their native Web UI.
 
 </section>
 
@@ -85,9 +85,7 @@ The most important plugins for Obsidian for me are: [Auto Card Link](https://git
 
 ### Browser
 
-There is hardly any other piece of software that has changed the world as much as the browser. Starting with Netscape Navigator, then IE and various iterations of Firefox, I eventually landed with the industry leader **[Google Chrome](https://www.google.com/chrome/)**. For a bit more privacy, I use more often **[Vivaldi](https://vivaldi.com/)**. Maybe it will be my default browser in the future.
-
-The most important extensions for Chrome for me are: [Checker Plus for Gmail](https://chromewebstore.google.com/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj), [Copy Link](https://chromewebstore.google.com/detail/copy-link/mjpbijfgaajfmabmfnabchojdlpfnbbi), [JSON Viewer](https://chromewebstore.google.com/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh), [Pushbullet](https://chromewebstore.google.com/detail/pushbullet/chlffgpmiacpedhhbkiomidkjlcfhogd), [2FAS](https://chromewebstore.google.com/detail/2fas-two-factor-authentic/dbfoemgnkgieejfkaddieamagdfepnff) and the [Web Essentials](https://chromewebstore.google.com/detail/web-essentials/mghdcdlpcdiodelbplncnodiiadljhhk).
+There is hardly any other piece of software that has changed the world as much as the browser. Starting with Netscape Navigator, then IE and various iterations of Firefox, I eventually landed with the industry leader **[Google Chrome](https://www.google.com/chrome/)**. For a bit more privacy, I actually mostly use **[Vivaldi](https://vivaldi.com/)** as my default browser.
 
 ### File Management
 
@@ -109,7 +107,7 @@ You can use the export function to get photos out of Lightroom, but it's easier 
 
 When I'm not working with my own photos, I use the Windows classic **[Paint.NET](https://www.getpaint.net/)** to manipulate images of any kind.
 
-I don't post any uncompressed images on the web. The two applications **[PNGGauntlet](https://pnggauntlet.com/)** and **[JPEGmini](https://www.jpegmini.com/)** are, in my opinion, the best and most convenient for the respective image format.
+I don't post any uncompressed images on the web. In the past I used the two applications **[PNGGauntlet](https://pnggauntlet.com/)** and **[JPEGmini](https://www.jpegmini.com/)**, but these days I always go with **[Caesium Image Compressor](https://saerasoft.com/caesium/)**, as it combines all the features I need.
 
 For many years **[Cropper](https://github.com/brhinescot/Cropper)** was my solution for creating screenshots under Windows. Unfortunately, the project is not being continued and I am slowly replacing it with **[Greenshot](https://getgreenshot.org/)**.
 
@@ -145,12 +143,12 @@ Building mail functionality into a software program is something quite normal an
 
 ### Communication
 
-It's sometimes really difficult to communicate with friends without **WhatsApp**, but it was a conscious decision for me and I'm gradually moving more people to **[Signal](https://signal.org/)** or (much less common now) **[Threema](https://threema.ch/)**.
+It's sometimes really difficult to communicate with friends without **WhatsApp**, but it was a conscious decision for me and I'm gradually moving more people to **[Signal](https://signal.org/)**.
 
 ### Streaming
 
 In this time without data mediums, people are streaming for all they're worth. You can gain some independence from the major players with your own home solution, for example with **[Jellyfin](https://jellyfin.org/)**.
 
-Listening to music without the internet and therefore streaming means first copying/synchronising the files to the smartphone and then playing them in a suitable player. In my case, this is the **[BlackPlayer](https://play.google.com/store/apps/details?id=com.musicplayer.blackplayerfree)**.
+Listening to music without the internet and therefore streaming means first copying/synchronising the files to the smartphone and then playing them in a suitable player. In my case, this is the **[Symfonium](https://symfonium.app)**.
 
 </section>
