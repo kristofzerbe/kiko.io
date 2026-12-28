@@ -21,9 +21,9 @@ bandcamp:
   track: Juno|187543507
 syndication:
   - site: Bubbles
-    url: 
+    url: https://bubbles.town/entry/44846995
   - site: Mastodon
-    url: 
+    url: https://indieweb.social/@kiko/117864781610579092
 ---
 
 It's almost become a tradition for me at the end of the year to pick up what Robb Knight started in 2023 with [defaults.rknight.me](https://defaults.rknight.me/), simply to document for myself the direction in which my app usage is heading and perhaps to remind myself to finally make a change here and there. Here is the 2026 edition … and a corresponding updated version of my [/uses](/uses) page.
