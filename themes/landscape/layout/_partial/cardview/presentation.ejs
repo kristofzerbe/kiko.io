@@ -2,11 +2,20 @@
 <span id="view-presentation">
   <input type="radio" name="view-presentation" id="presentation-grid"
          data-presentation="grid"
-         data-next-presentation="list"
+         data-next-presentation="<%= (pagetype === "photos") ? "gallery" : "list" %>"
          checked>
-  <label for="presentation-grid" title="NEXT: Display as list">
+  <label for="presentation-grid" title="NEXT: Display as <%= (pagetype === "photos") ? "gallery" : "list" %>">
     <mark>grid</mark>
   </label>
+  <% if (pagetype === "photos") { %>
+  <input type="radio" name="view-presentation" id="presentation-gallery"
+         data-presentation="gallery"
+         data-next-presentation="list"
+         checked>
+  <label for="presentation-gallery" title="NEXT: Display as list">
+    <mark>gallery</mark>
+  </label>
+  <% } %>
   <input type="radio" name="view-presentation" id="presentation-list"
          data-presentation="list"
          data-next-presentation="grid">
